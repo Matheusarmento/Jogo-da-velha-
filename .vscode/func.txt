@@ -1,0 +1,3 @@
+Abra o terminal no VS Code (Ctrl+'), com a pasta do projeto aberta.
+Para jogar, rode python main.py (no Windows, se não funcionar, use py main.py). Escolha o modo, quem começa e o algoritmo.
+Para gerar os gráficos do relatório, instale o matplotlib com pip install matplotlib e rode python main.py --benchmark --partidas 50. Com 300 partidas, como no relatório, leva alguns minutos. Os arquivos aparecem na pasta resultados/.

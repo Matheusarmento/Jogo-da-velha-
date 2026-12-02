@@ -1,0 +1,4 @@
+{
+  "python.analysis.extraPaths": ["${workspaceFolder}"],
+  "editor.formatOnSave": false
+}
